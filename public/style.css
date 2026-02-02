@@ -1,0 +1,39 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: url('library.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #d8bc4d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+/* body{font-family:Arial,sans-serif;background:#f4f4f9;color:#333} */
+header{background:#003366;padding:15px 40px}
+.navbar{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:bold;color:#ffd700}
+.nav-links{list-style:none;display:flex}
+.nav-links li{margin:0 10px}
+.nav-links a{text-decoration:none;color:white;font-weight:500}
+.nav-links a.active,.nav-links a:hover{color:#ffd700}
+
+.hero{height:80vh;background:url('library.jpg') no-repeat center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
+.hero h1{font-size:48px;animation:fadeInDown 2s}
+.hero p{font-size:20px;margin:15px 0;animation:fadeInUp 2s}
+
+.btn{background:#ffd700;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;color:#003366}
+.features{display:flex;justify-content:space-around;padding:50px;background:#fff}
+.feature{width:30%;text-align:center}
+.page-section{padding:60px;background:white;margin:40px auto;width:80%;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);text-align:center}
+.login-form{display:flex;flex-direction:column;max-width:300px;margin:auto}
+.login-form input,.login-form textarea{margin:10px 0;padding:10px;border:1px solid #ccc;border-radius:5px}
+.login-form button{padding:12px;background:#003366;color:white;border:none;border-radius:5px;cursor:pointer}
+.login-form button:hover{background:#002244}
+.transactions-table{width:100%;border-collapse:collapse;margin-top:20px}
+.transactions-table th,.transactions-table td{border:1px solid #ddd;padding:10px}
+.transactions-table th{background:#003366;color:white}
+footer{text-align:center;padding:20px;background:#003366;color:white;margin-top:auto}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
